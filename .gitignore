@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+elliptic_bitcoin_dataset/
+data/Base.csv
+model.joblib
+report/*.aux
+report/*.log
+report/*.out
+report/report.pdf
+data/aci_iot_combined.csv
